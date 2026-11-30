@@ -36,7 +36,7 @@
         "yiisoft/aliases": "^3.1",
         "yiisoft/config": "^1.6.2",
         "yiisoft/definitions": "^3.4.1",
-        "yiisoft/di": "^1.4.1",
+        "yiisoft/di": "^1.5.0",
         "yiisoft/log": "^2.2.1",
         "yiisoft/log-target-file": "^3.1",
         "yiisoft/yii-console": "^2.4.2",
